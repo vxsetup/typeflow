@@ -7,9 +7,24 @@ const __dirname = fileURLToPath(new URL('.', import.meta.url));
 
 export default defineConfig({
   plugins: [react()],
+
+  base: '/typeflow/',
+  
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src')
+    }
+  },
+  build: {
+    outDir: 'dist',
+    sourcemap: false,
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          react:  ['react', 'react-dom'],
+          zustand: ['zustand'],
+        }
+      }
     }
   },
   server: {
