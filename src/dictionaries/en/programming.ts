@@ -1,0 +1,23 @@
+export const programmingWordsEn: string[] = [
+  'function', 'variable', 'constant', 'array', 'object', 'class', 'interface',
+  'inheritance', 'polymorphism', 'encapsulation', 'abstraction', 'algorithm',
+  'structure', 'recursion', 'iteration', 'compiler', 'interpreter', 'debug',
+  'testing', 'refactor', 'optimize', 'async', 'await', 'promise', 'callback',
+  'thread', 'concurrent', 'parallel', 'mutex', 'lock', 'database', 'query',
+  'transaction', 'index', 'migration', 'cache', 'memory', 'pointer', 'reference',
+  'stack', 'heap', 'queue', 'linkedlist', 'hashmap', 'binary', 'tree', 'graph',
+  'sort', 'search', 'complexity', 'runtime', 'exception', 'error', 'try', 'catch',
+  'finally', 'throw', 'return', 'export', 'import', 'module', 'package', 'namespace',
+  'scope', 'closure', 'lambda', 'generic', 'template', 'enum', 'struct', 'union',
+  'boolean', 'integer', 'float', 'string', 'null', 'undefined', 'void', 'static',
+  'public', 'private', 'protected', 'abstract', 'virtual', 'override', 'implements',
+  'extends', 'constructor', 'destructor', 'getter', 'setter', 'property', 'method',
+  'parameter', 'argument', 'invoke', 'instantiate', 'serialize', 'deserialize',
+  'json', 'xml', 'api', 'endpoint', 'request', 'response', 'header', 'payload',
+  'authentication', 'authorization', 'token', 'session', 'cookie', 'middleware',
+  'router', 'controller', 'model', 'view', 'component', 'render', 'state', 'props',
+  'hook', 'effect', 'reducer', 'action', 'dispatch', 'store', 'subscribe', 'observer',
+  'pattern', 'singleton', 'factory', 'builder', 'adapter', 'decorator', 'strategy',
+  'dependency', 'injection', 'coupling', 'cohesion', 'solid', 'principle', 'unittest',
+  'integration', 'mock', 'stub', 'assertion', 'coverage', 'benchmark', 'profiling'
+];

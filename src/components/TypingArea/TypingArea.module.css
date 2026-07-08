@@ -1,0 +1,125 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+/* ── Live bar ── */
+.liveBar {
+  display: flex;
+  gap: 2.5rem;
+  justify-content: center;
+  align-items: center;
+  min-height: 60px;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  pointer-events: none;
+}
+.liveBar.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+.statVal {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  transition: color 0.4s ease;
+}
+.statLbl {
+  font-size: 0.58rem;
+  color: var(--text-tertiary);
+  text-transform: lowercase;
+  letter-spacing: 0.1em;
+}
+
+/* ── Progress ── */
+.progressTrack {
+  width: 100%;
+  height: 2px;
+  background: var(--bg-tertiary);
+  border-radius: 1px;
+  overflow: hidden;
+}
+.progressBar {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 1px;
+  transition: width 0.15s linear;
+  opacity: 0.5;
+}
+
+/* ── Words container ── */
+.words {
+  width: 100%;
+  /* Ровно 3 строки */
+  height: calc(3 * 2.75rem);
+  overflow: hidden;
+  position: relative;
+  cursor: default;
+}
+
+/* ── Внутренний div который скроллится ── */
+.wordsInner {
+  display: flex;
+  flex-wrap: wrap;        /* слова переносятся на новую строку */
+  align-content: flex-start;
+  gap: 0;
+  font-size: 1.5rem;
+  line-height: 2.75rem;
+  font-family: var(--font-mono);
+  color: var(--text-tertiary);
+  letter-spacing: 0.01em;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  transition: top 0.15s ease;
+}
+
+/* ── Слово ── */
+.word {
+  display: inline-flex;
+  white-space: nowrap;   /* буквы внутри слова не переносятся */
+  margin-right: 0.55em;  /* пробел между словами */
+}
+
+/* ── Символ ── */
+.char {
+  display: inline-block;
+  position: relative;
+}
+.ok  { color: var(--text-primary); }
+.err {
+  color: var(--error);
+  background: rgba(255, 59, 48, 0.08);
+  border-radius: 2px;
+}
+
+/* ── Курсор ── */
+.cur::before {
+  content: '';
+  position: absolute;
+  left: -1px;
+  top: 4px;
+  bottom: 4px;
+  width: 2px;
+  background: var(--accent);
+  border-radius: 1px;
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}

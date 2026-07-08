@@ -1,0 +1,214 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.nameInput {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 0.4rem 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--text-primary);
+  flex: 1;
+  min-width: 180px;
+  transition: border-color 0.15s ease;
+}
+.nameInput:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.headerActions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.importBtn, .exportBtn {
+  padding: 0.35rem 0.8rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-family: var(--font-mono);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  background: var(--bg-tertiary);
+}
+.importBtn:hover, .exportBtn:hover {
+  border-color: var(--text-secondary);
+  color: var(--text-primary);
+}
+
+/* Halves */
+.halves {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.half {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  flex: 1;
+  min-width: 260px;
+}
+
+.halfTitle {
+  font-size: 0.72rem;
+  color: var(--text-tertiary);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.divider {
+  width: 1px;
+  background: var(--border-color);
+  align-self: stretch;
+}
+
+/* Grid controls */
+.gridControls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.gridLabel {
+  font-size: 0.72rem;
+  color: var(--text-tertiary);
+}
+.numInput {
+  width: 48px;
+  padding: 0.25rem 0.4rem;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-align: center;
+}
+.numInput:focus { outline: none; border-color: var(--accent); }
+
+/* Key grid */
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.gridRow {
+  display: flex;
+  gap: 3px;
+}
+.keyBtn {
+  width: 40px;
+  height: 40px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 0.6rem;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  cursor: pointer;
+  transition: all 0.12s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.keyBtn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-dim);
+}
+
+/* Key editor */
+.keyEditor {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  background: var(--bg-secondary);
+  border: 1px solid var(--accent);
+  border-radius: var(--radius-md);
+}
+.keyEditorTitle {
+  font-size: 0.75rem;
+  color: var(--accent);
+  font-family: var(--font-mono);
+}
+.keyEditorRow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.keyEditorLabel {
+  width: 70px;
+  font-size: 0.72rem;
+  color: var(--text-tertiary);
+  flex-shrink: 0;
+}
+.keyEditorInput {
+  flex: 1;
+  padding: 0.35rem 0.6rem;
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--text-primary);
+  transition: border-color 0.15s ease;
+}
+.keyEditorInput:focus { outline: none; border-color: var(--accent); }
+
+.keyEditorActions {
+  display: flex;
+  gap: 0.5rem;
+}
+.btnSave {
+  padding: 0.4rem 1rem;
+  background: var(--accent);
+  color: #000;
+  border-radius: var(--radius-sm);
+  font-size: 0.78rem;
+  font-weight: 600;
+  transition: filter 0.15s ease;
+}
+.btnSave:hover { filter: brightness(1.1); }
+.btnCancel {
+  padding: 0.4rem 1rem;
+  background: transparent;
+  border: 1px solid var(--border-color);
+  color: var(--text-secondary);
+  border-radius: var(--radius-sm);
+  font-size: 0.78rem;
+  transition: border-color 0.15s ease;
+}
+.btnCancel:hover { border-color: var(--text-secondary); }
+
+/* Apply */
+.btnApply {
+  align-self: flex-start;
+  padding: 0.6rem 1.5rem;
+  background: var(--accent);
+  color: #000;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: filter 0.15s ease, transform 0.1s ease;
+}
+.btnApply:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}

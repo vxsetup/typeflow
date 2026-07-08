@@ -1,0 +1,22 @@
+export const devopsToolsEn = [
+    'terraform', 'ansible', 'jenkins', 'gitlab', 'github', 'circleci',
+    'travisci', 'pipeline', 'cicd', 'continuous', 'integration', 'deployment',
+    'delivery', 'artifact', 'buildagent', 'runner', 'stage', 'trigger',
+    'webhook', 'infrastructure', 'iac', 'provisioning', 'orchestration',
+    'configuration', 'management', 'idempotent', 'playbook', 'inventory',
+    'module', 'resource', 'provider', 'state', 'plan', 'apply', 'destroy',
+    'workspace', 'backend', 'remote', 'variable', 'output', 'datasource',
+    'prometheus', 'grafana', 'alertmanager', 'exporter', 'metric', 'gauge',
+    'counter', 'histogram', 'scrape', 'target', 'elasticsearch', 'logstash',
+    'kibana', 'fluentd', 'fluentbit', 'observability', 'monitoring', 'logging',
+    'tracing', 'jaeger', 'zipkin', 'opentelemetry', 'spanid', 'traceid',
+    'vault', 'consul', 'nomad', 'packer', 'vagrant', 'chef', 'puppet',
+    'saltstack', 'cloudformation', 'pulumi', 'crossplane', 'bootstrap',
+    'baremetal', 'virtualization', 'hypervisor', 'vmware', 'proxmox',
+    'aws', 'azure', 'gcp', 'ec2', 'lambda', 's3', 'iam', 'vpc', 'subnet',
+    'securitygroup', 'loadbalancer', 'autoscalinggroup', 'cloudwatch',
+    'route53', 'cloudfront', 'rds', 'dynamodb', 'sqs', 'sns', 'eventbridge',
+    'serverless', 'faas', 'paas', 'iaas', 'saas', 'multicloud', 'hybridcloud',
+    'blueprint', 'runbook', 'incident', 'postmortem', 'sla', 'slo', 'sli',
+    'oncall', 'pagerduty', 'opsgenie', 'escalation', 'alerting', 'threshold'
+];

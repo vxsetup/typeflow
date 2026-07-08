@@ -1,0 +1,16 @@
+export const commonWordsEn: string[] = [
+  'the', 'be', 'to', 'of', 'and', 'a', 'in', 'that', 'have', 'it',
+  'for', 'not', 'on', 'with', 'he', 'as', 'you', 'do', 'at', 'this',
+  'but', 'his', 'by', 'from', 'they', 'we', 'say', 'her', 'she', 'or',
+  'an', 'will', 'my', 'one', 'all', 'would', 'there', 'their', 'what', 'so',
+  'up', 'out', 'if', 'about', 'who', 'get', 'which', 'go', 'me', 'when',
+  'make', 'can', 'like', 'time', 'no', 'just', 'him', 'know', 'take', 'people',
+  'into', 'year', 'your', 'good', 'some', 'could', 'them', 'see', 'other', 'than',
+  'then', 'now', 'look', 'only', 'come', 'its', 'over', 'think', 'also', 'back',
+  'after', 'use', 'two', 'how', 'our', 'work', 'first', 'well', 'way', 'even',
+  'new', 'want', 'because', 'any', 'these', 'give', 'day', 'most', 'us', 'is',
+  'water', 'long', 'find', 'here', 'thing', 'great', 'man', 'world', 'life', 'still',
+  'hand', 'high', 'right', 'old', 'too', 'mean', 'same', 'tell', 'does', 'set',
+  'three', 'want', 'air', 'well', 'also', 'play', 'small', 'end', 'put', 'home',
+  'read', 'need', 'land', 'different', 'move', 'try', 'kind', 'point', 'page', 'letter'
+];

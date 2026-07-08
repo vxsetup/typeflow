@@ -1,0 +1,85 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 2rem;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  font-size: 1rem;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.summary {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.errorCount {
+  color: var(--error);
+}
+
+.errorSection {
+  padding-top: 1rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.errorTitle {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.errorList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.errorItem {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.errorKey {
+  width: 30px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--error);
+}
+
+.errorBar {
+  flex: 1;
+  height: 6px;
+  background: var(--bg-tertiary);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.errorBarFill {
+  height: 100%;
+  background: var(--error);
+  border-radius: 3px;
+}
+
+.errorValue {
+  width: 30px;
+  text-align: right;
+  font-size: 0.8rem;
+  color: var(--text-tertiary);
+}

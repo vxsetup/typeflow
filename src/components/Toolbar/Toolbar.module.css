@@ -1,0 +1,84 @@
+.toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 0.5rem 0 1rem;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  gap: 0.15rem;
+}
+
+.separator {
+  width: 1px;
+  height: 16px;
+  background: var(--border-color);
+  margin: 0 0.4rem;
+  flex-shrink: 0;
+}
+
+/* Базовая кнопка-пилюля */
+.pill {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  transition: color var(--transition-fast), background var(--transition-fast);
+  white-space: nowrap;
+  line-height: 1;
+}
+
+.pill:hover {
+  color: var(--text-primary);
+  background: var(--bg-tertiary);
+}
+
+.pillActive {
+  color: var(--accent) !important;
+  background: var(--accent-dim) !important;
+}
+
+.pillIcon {
+  font-size: 0.7rem;
+  opacity: 0.8;
+}
+
+/* Маленькая пилюля для категорий */
+.pillSm {
+  padding: 0.28rem 0.6rem;
+  font-size: 0.73rem;
+}
+
+/* Числа */
+.num {
+  padding: 0.35rem 0.55rem;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  transition: color var(--transition-fast), background var(--transition-fast);
+  min-width: 28px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.num:hover {
+  color: var(--text-primary);
+  background: var(--bg-tertiary);
+}
+
+.numActive {
+  color: var(--accent) !important;
+  font-weight: 600;
+}

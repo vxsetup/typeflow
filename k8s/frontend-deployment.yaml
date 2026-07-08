@@ -1,0 +1,54 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: typeflow-frontend
+  namespace: typeflow
+  labels:
+    app: typeflow-frontend
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: typeflow-frontend
+  template:
+    metadata:
+      labels:
+        app: typeflow-frontend
+    spec:
+      containers:
+      - name: frontend
+        image: typeflow/frontend:latest
+        ports:
+        - containerPort: 80
+        resources:
+          requests:
+            memory: "64Mi"
+            cpu: "100m"
+          limits:
+            memory: "128Mi"
+            cpu: "200m"
+        livenessProbe:
+          httpGet:
+            path: /health
+            port: 80
+          initialDelaySeconds: 10
+          periodSeconds: 30
+        readinessProbe:
+          httpGet:
+            path: /health
+            port: 80
+          initialDelaySeconds: 5
+          periodSeconds: 10
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: typeflow-frontend-service
+  namespace: typeflow
+spec:
+  selector:
+    app: typeflow-frontend
+  ports:
+    - port: 80
+      targetPort: 80
+  type: ClusterIP

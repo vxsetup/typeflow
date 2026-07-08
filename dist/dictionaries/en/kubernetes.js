@@ -1,0 +1,22 @@
+export const kubernetesWordsEn = [
+    'kubernetes', 'kubectl', 'pod', 'deployment', 'service', 'namespace',
+    'configmap', 'secret', 'ingress', 'egress', 'cluster', 'node', 'master',
+    'worker', 'etcd', 'apiserver', 'scheduler', 'controller', 'kubelet',
+    'kubeproxy', 'replicaset', 'statefulset', 'daemonset', 'job', 'cronjob',
+    'persistentvolume', 'persistentvolumeclaim', 'storageclass', 'volume',
+    'container', 'initcontainer', 'sidecar', 'label', 'selector', 'annotation',
+    'taint', 'toleration', 'affinity', 'antiaffinity', 'nodeport', 'clusterip',
+    'loadbalancer', 'externalname', 'endpoint', 'networkpolicy', 'rbac',
+    'role', 'rolebinding', 'clusterrole', 'clusterrolebinding', 'serviceaccount',
+    'context', 'kubeconfig', 'helm', 'chart', 'release', 'values', 'template',
+    'operator', 'crd', 'customresource', 'webhook', 'admission', 'mutating',
+    'validating', 'finalizer', 'ownerreference', 'garbagecollection', 'quota',
+    'limitrange', 'resourcequota', 'hpa', 'autoscaling', 'vpa', 'pdb',
+    'disruption', 'rolling', 'update', 'rollback', 'revision', 'probe',
+    'liveness', 'readiness', 'startup', 'restart', 'evict', 'drain', 'cordon',
+    'uncordon', 'taint', 'nodeselector', 'podspec', 'containerspec', 'manifest',
+    'apply', 'delete', 'describe', 'logs', 'exec', 'port-forward', 'proxy',
+    'namespace', 'context', 'cluster-admin', 'kustomize', 'overlay', 'patch',
+    'argocd', 'gitops', 'flux', 'istio', 'servicemesh', 'envoy', 'sidecar-proxy',
+    'canary', 'bluegreen', 'deployment-strategy', 'headless', 'statefulset'
+];
